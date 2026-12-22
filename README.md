@@ -46,12 +46,3 @@ Hey, I'm Rakshit, a final-year Computer Science student at The NorthCap Universi
 </p>
 
 <p align="center"><sub>Built with <a href="https://github.com/m1ssmee">Krish Pandit</a>. Try <a href="https://bodymap-qu9s.vercel.app">BodyMap</a> or <a href="https://codebase-tavern.vercel.app/tavern?demo=1">Codebase Tavern</a> live.</sub></p>
-
-## Commit history
-
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/pacman-phone.svg" />
-    <img src="assets/pacman.svg" width="880" alt="Pac-Man and four ghosts eating my GitHub contribution graph" />
-  </picture>
-</p>
