@@ -44,5 +44,3 @@ Hey, I'm Rakshit, a final-year Computer Science student at The NorthCap Universi
   <a href="https://github.com/sa8an666/CropScan"><img src="assets/cropscan.svg" width="148" alt="CropScan: crop disease detection from leaf photos" /></a>
   <a href="https://github.com/sa8an666/DreamScript"><img src="assets/dreamscript.svg" width="148" alt="DreamScript: a dream journal that detects type, mood and symbols" /></a>
 </p>
-
-<p align="center"><sub>Built with <a href="https://github.com/m1ssmee">Krish Pandit</a>. Try <a href="https://bodymap-qu9s.vercel.app">BodyMap</a> or <a href="https://codebase-tavern.vercel.app/tavern?demo=1">Codebase Tavern</a> live.</sub></p>
